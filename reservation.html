@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Halaman Reservasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Form Reservasi</h1>
+
+  <form action="#" method="post">
+    <!-- Nama -->
+    <label>Nama Lengkap:</label><br>
+    <input type="text" name="nama" required><br><br>
+
+    <!-- Email -->
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <!-- Nomor HP -->
+    <label>Nomor HP:</label><br>
+    <input type="tel" name="hp" required><br><br>
+
+    <!-- Tanggal -->
+    <label>Tanggal Reservasi:</label><br>
+    <input type="date" name="tanggal" required><br><br>
+
+    <!-- Jam -->
+    <label>Jam:</label><br>
+    <input type="time" name="jam" required><br><br>
+
+    <!-- Jumlah Orang -->
+    <label>Jumlah Orang:</label><br>
+    <input type="number" name="jumlah" min="1" max="10" required><br><br>
+
+    <!-- Cabang -->
+    <label>Pilih Cabang:</label><br>
+    <select name="cabang" required>
+      <option value="">-- Pilih Cabang --</option>
+      <option value="jakarta">Jakarta</option>
+      <option value="bandung">Bandung</option>
+    </select><br><br>
+
+    <!-- Permintaan Khusus -->
+    <label>Permintaan Khusus:</label><br>
+    <textarea name="permintaan" rows="4"></textarea><br><br>
+
+    <!-- Checkbox -->
+    <input type="checkbox" required>
+    <label>Saya memastikan data yang diisi sudah benar</label><br><br>
+
+    <!-- Submit -->
+    <button type="submit">Kirim Reservasi</button>
+  </form>
+
+  <hr>
+
+  <!-- Contact Support -->
+  <h2>Contact Support</h2>
+  <p>Email: support@restoran.com</p>
+  <p>Telepon: 0812-3456-7890</p>
+
+  <hr>
+
+  <!-- FAQ -->
+  <h2>FAQ</h2>
+  <ul>
+    <li><strong>Apakah reservasi wajib?</strong><br>Disarankan untuk menghindari antrian.</li>
+    <li><strong>Berapa maksimal jumlah orang?</strong><br>Maksimal 10 orang per reservasi.</li>
+    <li><strong>Apakah bisa ubah jadwal?</strong><br>Bisa, silakan hubungi support.</li>
+  </ul>
+
+</body>
+</html>
